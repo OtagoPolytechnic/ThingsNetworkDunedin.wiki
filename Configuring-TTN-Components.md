@@ -1,7 +1,7 @@
 ## Requirments
 * Ubuntu 14.04/16.04 Server
-* Docker
-* Docker-Compose
+* [Docker](https://www.docker.com)
+* [Docker-Compose](https://github.com/docker/compose)
 * [TTN Docker-Compose file](https://github.com/OtagoPolytechnic/ThingsNetworkDunedin/blob/master/ttn_workspace/docker-compose.yml)
 
 This guide will setup the 3 core components (Router, Broker, Handler) required to run TTN locally (for testing/private 
