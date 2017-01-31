@@ -2,6 +2,15 @@ The Gateway build instructions are located [here](http://otagopolytechnic.github
 
 To access the configuration, you can SSH to the Raspberry Pi using the static ip address set, or by directly connecting to it.
 
+username: pi     
+password: raspberry
+
+Configuration files are located in: ~/lora/packet_forwarder/basic_pkt_fwd/    
+global_config.json contains frequency settings    
+local_config.json contains server/router address    
+
+[Here](https://github.com/OtagoPolytechnic/ThingsNetworkDunedin/blob/master/global_conf.json) is a copy of global_config.json with the frequencies set for AU/NZ 900mhz
+
 Depending what floor of D Block the gateway is located the static IP address varies and requires manual configuration when relocating it. 
 Below is the 2 static IP address you can set depending on the floor.
 
