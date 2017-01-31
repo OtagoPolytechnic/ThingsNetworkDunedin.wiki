@@ -1,3 +1,6 @@
+N.B. The following material may become superfluous if you source a pre-built Gateway from TTN. This has only this semester become possible, as the project has now been granted funding for more expensive purchases.   
+
+
 The Gateway build instructions are located [here](http://otagopolytechnic.github.io/ThingsNetworkDunedin/gateway.html)
 
 To access the configuration, you can SSH to the Raspberry Pi using the static ip address set, or by directly connecting to it.
