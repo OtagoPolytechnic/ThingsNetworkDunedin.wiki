@@ -1,1 +1,1 @@
-TODO
+The Gateway build instructions are located [here](http://otagopolytechnic.github.io/ThingsNetworkDunedin/gateway.html)
